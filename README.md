@@ -30,11 +30,11 @@ Technical Assessment that ensures candidates demonstrates practical expertise ra
    A) `arr[1:3, 1:3]`  
    B) `arr[1:, 1:3]`  
    C) `arr[1:3, 1:2]`  
-   D) `arr[[1,2], [1,2]]`  
+   D) `arr[[1,2], [1,2]]`
 
 3. **Vectorized Operations**  
    Replace all negative values in `arr = np.array([-2, -1, 0, 1, 2])` with `0` using a **single vectorized operation**.  
-   *(Write the code)*  
+   *(Write the code)*
 
 4. **Aggregation & NaN Handling**  
    Compute the row-wise mean of `matrix` below, ignoring `NaN` values:  
@@ -42,6 +42,7 @@ Technical Assessment that ensures candidates demonstrates practical expertise ra
    matrix = np.array([[1, np.nan, 3], [4, 5, np.nan]])
    ```  
    *(Write the code)*  
+
 
 5. **Advanced Indexing**  
    What does this code return?  
@@ -55,6 +56,7 @@ Technical Assessment that ensures candidates demonstrates practical expertise ra
    B) `[True, False, True, False]`  
    C) `[20, 40]`  
    D) Error  
+
 
 ---
 
@@ -93,6 +95,7 @@ Technical Assessment that ensures candidates demonstrates practical expertise ra
    ```  
    *(Write the code)*  
 
+
 10. **Time Series & Resampling**  
     Convert `'Date'` to datetime, set it as the index, and resample to **monthly frequency**, summing `'Value'`.  
     ```python
@@ -102,6 +105,7 @@ Technical Assessment that ensures candidates demonstrates practical expertise ra
     })
     ```  
     *(Write the code)*  
+
 
 
 
